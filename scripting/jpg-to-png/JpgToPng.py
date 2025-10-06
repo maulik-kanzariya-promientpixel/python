@@ -4,9 +4,9 @@ from PIL import Image,ImageEnhance
 
 _,source_dir,dest_dir,*others = sys.argv
 
-brightness= int(others[0]) if len(others) > 1 else 1
-contrast= int(others[0]) if len(others) > 2 else 1
-sharpness= int(others[0]) if len(others) > 3 else 1
+brightness= float(others[0]) if len(others) > 1 else 1
+contrast= float(others[1]) if len(others) > 2 else 1
+sharpness= float(others[2]) if len(others) > 3 else 1
 
 if not os.path.exists(dest_dir):
     os.makedirs(dest_dir)
