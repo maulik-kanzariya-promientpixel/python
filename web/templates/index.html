@@ -1,4 +1,26 @@
 {% extends "base.html" %} {% block content %}
-<h2>Welcome to Main Page</h2>
-<p>This is the main content.</p>
+<div class="position-relative w-100 vh-100 overflow-hidden">
+  <video
+    class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover"
+    src="{{ url_for('static', filename='light.mp4') }}"
+    autoplay
+    loop
+    muted
+    playsinline
+  ></video>
+
+  <div
+    class="position-absolute top-0 start-0 w-100 h-100"
+    style="background: rgba(0, 0, 0, 0.4)"
+  ></div>
+
+  <div
+    class="position-absolute top-50 start-50 translate-middle text-white text-center"
+  >
+    <h1 class="fw-bold display-4">Car Dekhle — Nahi Dekha Toh Kya Dekha!</h1>
+    <p class="lead">Jo na dekhe, wo literally patchtaye!</p>
+  </div>
+</div>
+
+<div class="position-relative w-100 vh-100 overflow-hidden"></div>
 {% endblock %}
